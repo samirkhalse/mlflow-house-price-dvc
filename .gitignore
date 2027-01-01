@@ -1,6 +1,16 @@
+# Conda / Python virtual environment
 venv/
-.venv/
+ 
+# EDA report (made by src/eda.py; MLflow keeps a copy in every run)
+reports/
+ 
+# MLflow local files
+mlflow.db
+mlartifacts/
+ 
+# Jupyter and Python cache
+.ipynb_checkpoints/
 __pycache__/
-*.pyc
-.env
-mlruns/
+ 
+# macOS
+.DS_Store
